@@ -1762,3 +1762,12 @@ copilot init --app cgm \
 ```
 
 This GitHub repository structure provides a complete, production-ready implementation of the CGM framework with proper documentation, testing, and deployment configurations.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. CRYSTALLINE GENOMIC MEDICINE`
+2. `2. TECHNICAL SPECIFICATIONS`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. WHITEPAPER`
